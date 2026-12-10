@@ -39,7 +39,7 @@
         </inertial>
         <visual>
             <geometry>
-                <mesh filename="package://alex_description/meshes/alex_v2/v2_arm/left_arm/l_shoulder_y_purdue.obj"/>
+                <mesh filename="package://alex_description/meshes/alex_v2/v2_arm/left_arm/l_shoulder_y.obj"/>
             </geometry>
             <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
         </visual>
@@ -53,7 +53,7 @@
         </inertial>
         <visual>
             <geometry>
-                <mesh filename="package://alex_description/meshes/alex_v2/v2_arm/left_arm/l_shoulder_x_purdue.obj"/>
+                <mesh filename="package://alex_description/meshes/alex_v2/v2_arm/left_arm/l_shoulder_x.obj"/>
             </geometry>
             <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
         </visual>
@@ -67,7 +67,7 @@
         </inertial>
         <visual>
             <geometry>
-                <mesh filename="package://alex_description/meshes/alex_v2/v2_arm/left_arm/l_shoulder_z_purdue.obj"/>
+                <mesh filename="package://alex_description/meshes/alex_v2/v2_arm/left_arm/l_shoulder_z.obj"/>
             </geometry>
             <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
         </visual>
