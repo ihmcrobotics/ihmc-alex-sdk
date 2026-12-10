@@ -24,7 +24,7 @@
         </inertial>
         <visual>
             <geometry>
-                <mesh filename="package://alex_description/meshes/alex_v2/cycloidal_arm/LEFT_ELBOW_PITCH_LINK_413mm_LENGTH.obj"/>
+                <mesh filename="package://alex_description/meshes/alex_v2/v1_arm/LEFT_ELBOW_PITCH_LINK_413mm_LENGTH.obj"/>
             </geometry>
             <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
         </visual>

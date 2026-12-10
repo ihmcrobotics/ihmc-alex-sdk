@@ -1,7 +1,7 @@
 # Blender 5.1.1
 # www.blender.org
-mtllib head_purdue.mtl
-o head_purdue
+mtllib head.mtl
+o head
 v 0.082093 -0.055000 0.099107
 v 0.080602 -0.055000 0.098593
 v 0.081467 -0.055000 0.097375

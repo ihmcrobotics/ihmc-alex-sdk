@@ -1,7 +1,7 @@
 # Blender 5.1.1
 # www.blender.org
-mtllib r_elbow_y_purdue.mtl
-o r_elbow_y_purdue
+mtllib r_elbow_y.mtl
+o r_elbow_y
 v 0.001376 0.023940 -0.053708
 v -0.000409 0.023943 -0.054091
 v 0.002154 0.023940 -0.051584

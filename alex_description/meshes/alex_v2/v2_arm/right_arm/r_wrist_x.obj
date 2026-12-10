@@ -1,7 +1,7 @@
 # Blender 5.1.1
 # www.blender.org
-mtllib r_wrist_x_purdue.mtl
-o r_wrist_x_purdue
+mtllib r_wrist_x.mtl
+o r_wrist_x
 v 0.043000 -0.028690 -0.001301
 v 0.041687 -0.026148 -0.001050
 v 0.043000 -0.024555 -0.000117

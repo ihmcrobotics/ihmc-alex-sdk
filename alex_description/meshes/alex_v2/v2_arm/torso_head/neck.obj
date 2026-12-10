@@ -1,7 +1,7 @@
 # Blender 5.1.1
 # www.blender.org
-mtllib neck_purdue.mtl
-o neck_purdue
+mtllib neck.mtl
+o neck
 v 0.013362 -0.008704 -0.000000
 v 0.013129 -0.009417 0.003000
 v 0.012735 -0.009946 -0.000000

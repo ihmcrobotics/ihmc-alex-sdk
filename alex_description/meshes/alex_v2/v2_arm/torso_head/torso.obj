@@ -1,7 +1,7 @@
 # Blender 5.1.1
 # www.blender.org
-mtllib torso_purdue.mtl
-o torso_purdue
+mtllib torso.mtl
+o torso
 v -0.019528 -0.056753 0.408866
 v -0.020576 -0.057373 0.408127
 v -0.020375 -0.061246 0.411794

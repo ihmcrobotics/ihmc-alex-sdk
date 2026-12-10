@@ -18,13 +18,13 @@
         </inertial>
         <visual>
             <geometry>
-                <mesh filename="package://alex_description/meshes/alex_v2/cycloidal_arm/LeftElbowPitchLink.obj"/>
+                <mesh filename="package://alex_description/meshes/alex_v2/v1_arm/LeftElbowPitchLink.obj"/>
             </geometry>
             <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
         </visual>
         <collision name="left_elbow_y_collision">
             <geometry>
-                <mesh filename="package://alex_description/meshes/alex_v2/cycloidal_arm/LeftElbowPitchLink_convex.stl"/>
+                <mesh filename="package://alex_description/meshes/alex_v2/v1_arm/LeftElbowPitchLink_convex.stl"/>
             </geometry>
             <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
         </collision>
@@ -47,14 +47,14 @@
         </inertial>
         <visual>
             <geometry>
-                <mesh filename="package://alex_description/meshes/alex_v2/cycloidal_arm/LeftWristYawLink.obj"/>
+                <mesh filename="package://alex_description/meshes/alex_v2/v1_arm/LeftWristYawLink.obj"/>
             </geometry>
             <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
         </visual>
         <collision name="left_wrist_z_collision">
             <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
             <geometry>
-                <mesh filename="package://alex_description/meshes/alex_v2/cycloidal_arm/LeftWristYawLink_convex.stl"/>
+                <mesh filename="package://alex_description/meshes/alex_v2/v1_arm/LeftWristYawLink_convex.stl"/>
             </geometry>
         </collision>
     </link>
@@ -76,14 +76,14 @@
         </inertial>
         <visual>
             <geometry>
-                <mesh filename="package://alex_description/meshes/alex_v2/cycloidal_arm/LeftWristRollLink.obj"/>
+                <mesh filename="package://alex_description/meshes/alex_v2/v1_arm/LeftWristRollLink.obj"/>
             </geometry>
             <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
         </visual>
         <collision name="left_wrist_x_collision">
             <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
             <geometry>
-                <mesh filename="package://alex_description/meshes/alex_v2/cycloidal_arm/LeftWristRollLink_convex.stl"/>
+                <mesh filename="package://alex_description/meshes/alex_v2/v1_arm/LeftWristRollLink_convex.stl"/>
             </geometry>
         </collision>
     </link>
@@ -105,14 +105,14 @@
         </inertial>
         <visual>
             <geometry>
-                <mesh filename="package://alex_description/meshes/alex_v2/cycloidal_arm/LeftGripperYawLink.obj"/>
+                <mesh filename="package://alex_description/meshes/alex_v2/v1_arm/LeftGripperYawLink.obj"/>
             </geometry>
             <origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
         </visual>
         <collision name="left_fist_collision">
             <origin rpy="3.14159 0.0 3.14159" xyz="0.0 0.0 0.0"/>
             <geometry>
-                <mesh filename="package://alex_description/meshes/alex_v2/cycloidal_arm/LeftFist_convex.stl"/>
+                <mesh filename="package://alex_description/meshes/alex_v2/v1_arm/LeftFist_convex.stl"/>
             </geometry>
         </collision>
     </link>

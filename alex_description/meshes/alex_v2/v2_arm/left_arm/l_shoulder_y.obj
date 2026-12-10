@@ -1,7 +1,7 @@
 # Blender 5.1.2
 # www.blender.org
-mtllib l_shoulder_y_purdue.mtl
-o l_shoulder_y_purdue
+mtllib l_shoulder_y.mtl
+o l_shoulder_y
 v 0.031135 0.079088 0.001506
 v 0.031109 0.081299 0.000992
 v 0.031136 0.080109 -0.000908
