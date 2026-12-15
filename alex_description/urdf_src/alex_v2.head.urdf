@@ -52,9 +52,11 @@
             <origin rpy="1.5708 0.0 0.0" xyz="0.0 0.0 0.0"/>
         </visual>
         <collision name="head_collision">
-            <origin xyz="0.03237 -0.013568 0.007163" rpy="0 0 0"/>
+            <origin xyz="0.04 0.01 0.04" rpy="0 1.57 0"/>
             <geometry>
-                <sphere radius="0.14"/>
+                <capsule radius="0.1" length="0.08"/>
+                <!-- <box size="0.21 0.19 0.16"/> -->
+                <!-- <sphere radius="0.1"/> -->
             </geometry>
         </collision>
     </link>

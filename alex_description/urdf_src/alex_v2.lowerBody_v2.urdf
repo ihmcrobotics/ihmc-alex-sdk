@@ -655,9 +655,9 @@
         </collision>
         <collision name="torso_collision">
             <geometry>
-                <capsule radius="0.15" length="0.25"/>
+                <capsule radius="0.15" length="0.24"/>
             </geometry>
-            <origin xyz="-0.01 0.00 0.26" rpy="0 0.0 0"/>
+            <origin xyz="-0.01 0.00 0.262" rpy="0 0.0 0"/>
         </collision>
     </link>
 
